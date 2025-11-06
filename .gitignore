@@ -4,3 +4,5 @@ objects
 *.o
 *.a
 *.d
+bin/*.txt
+src/*.txt

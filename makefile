@@ -1,5 +1,6 @@
 .SUFFIXES:
 CXX       := g++
+# CXXFLAGS  := -std=c++17 -Wall -Wextra -Werror -O0 -g -pipe -fPIC -MMD -MP
 CXXFLAGS  := -std=c++17 -Wall -Wextra -Werror -Og -g -pipe -fPIC -MMD -MP
 # CXXFLAGS  := -std=c++17 -Wall -Wextra -Werror -O2 -g -pipe -fPIC -MMD -MP
 LDFLAGS   :=#

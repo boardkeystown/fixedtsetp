@@ -1,0 +1,6 @@
+*.e
+.vscode
+objects
+*.o
+*.a
+*.d
